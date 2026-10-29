@@ -1,0 +1,9 @@
+node_modules
+yarn.lock
+out
+*.csv
+tmp
+output
+.env
+.DS_Store
+*.tsbuildinfo

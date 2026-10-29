@@ -1,0 +1,22 @@
+name: Request LINZ Export
+
+on:
+  schedule:
+    - cron: "7 6 7 * *" # an hour before the main sync runs
+  workflow_dispatch:
+
+jobs:
+  requestExport:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 26.x
+
+      - run: npm i
+      - run: npm run request-export
+        env:
+          LINZ_API_KEY: ${{ secrets.LINZ_API_KEY }}

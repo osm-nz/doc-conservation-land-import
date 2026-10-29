@@ -1,0 +1,27 @@
+{
+  "type": "module",
+  "scripts": {
+    "start": "tsx --env-file-if-exists=.env src/main.ts",
+    "request-export": "tsx --env-file-if-exists=.env src/request-export.ts",
+    "lint": "eslint .",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@osm-conflation-engine/cli": "^3.14.0",
+    "@terraformer/wkt": "^2.2.2",
+    "adm-zip": "^0.6.1",
+    "fast-csv": "^5.0.8",
+    "koordinates-api": "^0.0.2"
+  },
+  "devDependencies": {
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "^26.1.1",
+    "@types/terraformer__wkt": "^2.0.3",
+    "eslint": "^10.6.0",
+    "eslint-config-kyle": "^29.0.1",
+    "tsx": "^4.23.0",
+    "typescript": "^6.0.3",
+    "vitest": "^5.0.5"
+  },
+  "prettier": "eslint-config-kyle/prettier"
+}
