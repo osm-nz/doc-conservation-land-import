@@ -7,7 +7,7 @@
     "test": "vitest"
   },
   "dependencies": {
-    "@osm-conflation-engine/cli": "^3.14.0",
+    "@osm-conflation-engine/cli": "^3.15.0",
     "@terraformer/wkt": "^2.2.2",
     "adm-zip": "^0.6.1",
     "fast-csv": "^5.0.8",

@@ -1,5 +1,11 @@
 /* eslint-disable dot-notation */
-import { type Config, type TagDiff, run } from '@osm-conflation-engine/cli';
+import {
+  type Config,
+  type TagDiff,
+  conflateTags,
+  mergeTags,
+  run,
+} from '@osm-conflation-engine/cli';
 import type { Geometry } from 'geojson';
 import {
   ALL_TAGS,
@@ -7,8 +13,7 @@ import {
   type Tags,
   preprocess,
 } from './util/preprocess.js';
-import { downloadExport } from './util/upstream/download.js';
-import { conflateTags, mergeTags } from './util/upstream/conflate-tags.js';
+import { downloadExport } from './util/download.js';
 
 const config: Config = {
   $schema:

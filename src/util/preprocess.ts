@@ -3,10 +3,9 @@ import { join } from 'node:path';
 import { pipeline } from 'node:stream/promises';
 import * as csv from 'fast-csv';
 import type { Feature, Geometry } from 'geojson';
-import { sourceDataDir, sourceDataFile } from './upstream/download.js';
+import { hash, wktToGeoJson } from '@osm-conflation-engine/cli';
+import { sourceDataDir, sourceDataFile } from './download.js';
 import { PROTECT_CLASS, type ProtectClass } from './constants.js';
-import { hash } from './upstream/object.js';
-import { wktToGeoJson } from './upstream/wktToGeoJson.js';
 
 export const ALL_TAGS = [
   'type',
